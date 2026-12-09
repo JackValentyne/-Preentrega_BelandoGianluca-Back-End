@@ -1,2 +1,2 @@
 # -Preentrega_BelandoGianluca-Back-End
-Preentrega para el curso Back-End Node JS de TalentoTech
+Proyecto final curso Back-End Node JS de TalentoTech
